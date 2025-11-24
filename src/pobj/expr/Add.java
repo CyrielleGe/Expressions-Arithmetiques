@@ -10,4 +10,12 @@ public class Add extends BinOp {
 	public String toString() {
 		return "( " + getLeft() + " + " + getRight() + " )";
 	}
+	
+	@Override
+	public int eval() {
+		if(getLeft() instanceof BinOp || getRight() instanceof BinOp) {
+			return eval();
+		}
+		
+	}
 }
