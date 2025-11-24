@@ -32,4 +32,9 @@ public class Constant implements Expression {
 	public int eval() {
 		return value;
 	}
+	
+	@Override
+	public<T> T accept(IVisitor<T> visitor) {
+		return visitor.visit(this);
+	}
 }

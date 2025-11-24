@@ -28,4 +28,9 @@ public class Var implements Expression {
 	public int eval() {
 		throw new UnsupportedOperationException("Contient des variables");
 	}
+	
+	@Override
+	public<T> T accept(IVisitor<T> visitor) {
+		return visitor.visit(this);
+	}
 }
