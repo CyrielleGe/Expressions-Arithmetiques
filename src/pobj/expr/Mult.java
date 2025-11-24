@@ -10,4 +10,9 @@ public class Mult extends BinOp {
 	public String toString() {
 		return getLeft() + " * " + getRight();
 	}
+	
+	@Override
+	public int eval() {
+		return getLeft().eval() * getRight().eval();
+	}
 }

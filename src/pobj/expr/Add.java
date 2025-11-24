@@ -13,9 +13,6 @@ public class Add extends BinOp {
 	
 	@Override
 	public int eval() {
-		if(getLeft() instanceof BinOp || getRight() instanceof BinOp) {
-			return eval();
-		}
-		
+		return getLeft().eval() + getRight().eval();
 	}
 }
