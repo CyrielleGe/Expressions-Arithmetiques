@@ -1,5 +1,8 @@
 package pobj.expr;
 
+/**
+ * TME 7 : Représente l'addition
+ */
 public class Add extends BinOp {
 	
 	public Add(Expression l, Expression r) {
@@ -11,6 +14,9 @@ public class Add extends BinOp {
 		return "( " + getLeft() + " + " + getRight() + " )";
 	}
 	
+	/**
+	 * Evaluation récursive car la classe étend BinOp
+	 */
 	@Override
 	public int eval() {
 		return getLeft().eval() + getRight().eval();

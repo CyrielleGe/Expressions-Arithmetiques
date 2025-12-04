@@ -1,5 +1,9 @@
 package pobj.expr;
 
+/**
+ * TME 7 : Représente une constante entière dans l'arbre d'expression
+ * Implémente l'évaluation et la prise en charge du Visiteur
+ */
 public class Constant implements Expression {
 	private int value;
 	

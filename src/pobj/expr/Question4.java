@@ -1,5 +1,8 @@
 package pobj.expr;
 
+/**
+ * TME 7 : Classe qui définit des expressions de test
+ */
 public class Question4 {
 	
 	public static Expression e1() {
